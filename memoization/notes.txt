@@ -1,0 +1,45 @@
+the memoization helps by storing the results of expensive function calls and reusing them when the same inputs occur again. this avoids the redundant calculations making your code more efficient
+
+what is memoization?
+memoization is an optimization technique primarily used to enhance the performance of algorithms by storing the results of expensive function calls and resuing them when the same input occur again. the memoization is particularly is effective in scenarios involving repeated computations like recursive algorithms, where the same calculations may be performed multiple times
+
+what is memoization used?
+memoization is a specific form of caching that is used in dynamic programming. the purpose of caching is to improve the performance of our programs and keep data accessible that can be used later. it basically stores the previously calculated result of the subproblem and reuses the stored result for the same subproblem. this removes the extra effort to calculate again and again for the same problem.
+
+where to use memoization?
+memoization is useful in situations where previously calculated results can be reused, it is particularly effective in recursive problems, especially those involving overlapping subproblems, where the same calculations are repeated multiple times.
+
+type of memoization - the implementation of memoization depends on the parameters that change and are responsible for solving the problem. memoization can be applied in various ways, based on the number of arguements in the recursive function. below are some common types of memoization:
+1d-memoization - used when the recursive function has one arguement whose value changes with every function call.
+2d-memoization - used when the recursive function has two arguements whose valyes change with every function call.
+3d-memoization - used when the recursive function has three arguements whose value change with every function call.
+
+
+how memoization technique is used in dynamic programming?
+Dynamic programming helps to efficiently solve problems that have overlapping subproblems and optimal substructure properties. The idea behind dynamic programming is to break the problem into smaller sub-problems and save the result for future use, thus eliminating the need to compute the result repeatedly.
+
+There are two approaches to formulate a dynamic programming solution:
+1. top down approach - this approach follows the memoization technique. it consits of recursion and caching. in computation, recursion represents the process of calling functions repeatedly, where as cache refers to the process of storing intermediate results.
+2. bottom up approach - this approach uses the tabulation technique to implement the dynamic programming solution. it addresses the same problems as before, but without recursion. in this approach, iteration replaces recursion. hence there is no stack overflow error or overheard of recursive procedures
+
+
+how memoization is different from tabulation?
+state -
+1. memoization- state transition is easy to think
+2. state transition relation is difficult to think
+
+code -
+1. code is easy and less complicated
+2. code gets complicated when a lot of conditions are required
+
+speed -
+1. slow due to many recursive calls and return statements
+2. fast as we directly access previous states from the table
+
+subproblem solving -
+1. if some subproblems in the subproblem space need not to be solved at all, the memoizaed solution has the advantage of solving only those subproblems that are definitely required
+2. if all subproblems must be solved at least once, a bottom up dynamic programming algorithm usually outperforms a top down memoized algorithm by a constant factor
+
+table entries -
+1. unlike the tabulated version, all enteries of the lookup table are not neccessarily filled in memoized version. the table is filled on demand
+2. in the tabulated versiom, starting from the first entery, all enteries are filled one by one
