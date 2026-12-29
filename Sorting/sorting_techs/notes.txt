@@ -1,0 +1,1 @@
+sorting refers to the rearrangement of a given array or a list of elements according to a comparison operator on the elements. the comparison operator is used to decide the new order of elements in the respective data structure

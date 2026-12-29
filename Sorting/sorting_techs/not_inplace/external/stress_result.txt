@@ -1,0 +1,2 @@
+cwd=D:\Codes\DSA\sorting\not_inpalce\external
+exe=True

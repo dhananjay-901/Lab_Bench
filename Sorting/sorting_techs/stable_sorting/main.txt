@@ -1,0 +1,7 @@
+stability is mainly essential when we have key value pairs with duplicate keys possible. and we wish to sort these objects by keys
+
+what is stable sorting algorithm?
+
+a sorting algorithm is said to be stable if two objects with equal keys appear in the same order in sorted output as they appear in the input data set
+
+do we care for simple arrays like the array of integers? when equal elements are indistinguishable such as with integers or more generally any data where the entire element is the key, stability is not an issue. stability is also not an issue if all keys are different
