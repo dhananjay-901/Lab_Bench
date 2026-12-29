@@ -1,0 +1,6 @@
+//the idea is to use xor operations to isolate the missing and repeating numbers. by xoring all array elements with numbers 1 to n we get the xor of our missing and repeating numbers. then using a set bits in this xor result, we can divide all numbers into two groups, which helps us seperate the missing and repeating numbers.
+
+#include <iostream>
+#include <vector>
+
+using namespace std;
